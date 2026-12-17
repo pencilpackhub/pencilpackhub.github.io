@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pencilpackinghub.github.io/sitemap.xml
+Sitemap: https://pencilpackhub.github.io/sitemap.xml
